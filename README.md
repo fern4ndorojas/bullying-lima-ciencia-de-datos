@@ -1,5 +1,7 @@
 # Análisis del bullying escolar en Lima Metropolitana (2022–2026)
 
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fern4ndorojas/bullying-lima-ciencia-de-datos/blob/main/preprocesado_bullying.ipynb)
+
 Trabajo final del curso **Introducción a la Ciencia de Datos** – Instituto IDAT, V ciclo.
 Docente: Susan Palacios Guzman.
 
@@ -28,6 +30,8 @@ jupyter notebook preprocesado_bullying.ipynb
 ```
 
 El notebook lee `datos/Bullying_Lima2.xlsx`; ejecuta las celdas en orden.
+
+**En Google Colab:** pulsa el botón «Abrir en Colab» y luego *Entorno de ejecución → Ejecutar todas*. La primera celda descarga el Excel automáticamente.
 
 ## Metodología
 
